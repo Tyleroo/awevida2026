@@ -52,11 +52,14 @@
       "image": "/src/assets/photos/5dfad9134035fda8b2ca3f401e19d5b7.jpg"
     },
     "tall": {
-      "image": "/src/assets/photos/img-7179.jpeg",
+      "image": "/src/assets/photos/img-7180.jpeg",
       "alt": "Gabi and her husband Jason, embracing under a floral wedding arch on the beach"
     },
     "small1": {
       "image": "/src/assets/photos/img-7421.jpeg"
+    },
+    "small2": {
+      "image": "/src/assets/photos/img-7179.jpeg"
     },
     "wide2": {
       "image": "/src/assets/photos/2bf2ca2387d04f7835b7a3e20a46bdf5.jpg",
